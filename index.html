@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de API com Fetch, Then e Async Await</title>
+</head>
+<body>
+    <form>
+        <label for="character-id">Qual personagem você quer?</label>
+        <!-- Campo de input do tipo number para capturar o ID do personagem [1] -->
+        <input type="number" id="character-id" placeholder="Ex: 6">
+        <!-- Botão "Vai" para disparar a requisição [1] -->
+        <button type="submit" id="go">Vai</button>
+    </form>
+
+    <!-- Tag <pre> para visualizar o objeto JSON de forma mais bonita [1] -->
+    <pre id="content"></pre>
+    <!-- Tag <img> para exibir a imagem do personagem [1] -->
+    <img id="image" src="" alt="Imagem do Personagem">
+
+    <!-- Link para o arquivo JavaScript, deve ser incluído ao final do body [1] -->
+    <script src="script.js"></script>
+</body>
+</html>
