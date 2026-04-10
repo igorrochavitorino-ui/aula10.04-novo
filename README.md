@@ -18,4 +18,4 @@ Este projeto foi desenvolvido para [explique o objetivo, ex: aprendizado, resolv
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/igorrochavitorino-ui/aula10.04-novo
